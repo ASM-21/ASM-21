@@ -16,6 +16,7 @@ Each repo gets one verdict: **Holds**, **Fails**, or **Narrower** than claimed.
 | [screenblind](https://github.com/ASM-21/screenblind) | The 15% screen, average carbon signals and annual net metering are safe shortcuts | Narrower: each misses a population it was never tested on |
 | [phantomload](https://github.com/ASM-21/phantomload) | Undelivered demand response is waste | Fails: the 61% gap is real, but it is not waste |
 | [saturationpoint](https://github.com/ASM-21/saturationpoint) | A TOU timer eases EV load on feeders | Fails: a single timer makes EV saturation worse |
+| [ratinggap](https://github.com/ASM-21/ratinggap) | Static thermal ratings are a safe number for lines and transformers | Narrower: safe mostly because the hot design day covers a calm-night wind assumption |
 | [reopt-billcheck](https://github.com/ASM-21/reopt-billcheck) | REopt.jl bills real utility tariffs correctly | Checked by an independent calculator built from the URDB field definitions |
 
 ### Other questions
