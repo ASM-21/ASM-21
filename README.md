@@ -26,6 +26,7 @@ Each repo gets one verdict: **Holds**, **Fails**, or **Narrower** than claimed.
 | [revlogid](https://github.com/ASM-21/revlogid) | Anki forgetting curves measure memory | Fails: they measure the scheduler |
 | [deadlost](https://github.com/ASM-21/deadlost) | A lost position is lost | Narrower: online players save far more, because over-the-board players resign |
 | [twistlab](https://github.com/ASM-21/twistlab) | Published cubing bounds are tight | Fails: the demigod bound overshoots by 35-59% |
+| [seventypercent](https://github.com/ASM-21/seventypercent) | When a prediction market says 70%, it happens 70% of the time | Narrower: close on Polymarket, not on Manifold, and the misses run toward longshots |
 
 ### Tools behind the checks
 - [plumbcert](https://github.com/ASM-21/plumbcert): an untrusted solver finds the answer, the Lean 4 kernel re-derives the claim. N-1 screening, tolerance stacks, scheduling, units.
