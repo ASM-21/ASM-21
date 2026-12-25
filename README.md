@@ -8,6 +8,19 @@ number is recomputed in CI, and retractions stay in the record.
 
 Each repo gets one verdict: **Holds**, **Fails**, or **Narrower** than claimed.
 
+### Sites
+| Site | What it is |
+|---|---|
+| [Portfolio](https://asm-21.github.io/ASM/) | Projects, engineering calculators and my MS thesis case study |
+| [Blog](https://asm-21.github.io/ASM/blog/) | One tested rule of thumb per post |
+| [Research index](https://asm-21.github.io/ASM/research/) | Every research repo below, with its verdict and DOI |
+| [Energy systems doctoral program](https://asm-21.github.io/energy-systems-doctoral-program/) | A self-study, doctoral-level curriculum in power systems, electricity markets and policy |
+| [Setpoint Athletics](https://setpoint-athletics-website.vercel.app/) | Smart insoles that flag volleyball injury risk |
+| [bc-changes](https://asm-21.github.io/bc-changes/) | What changed between Battle Cats game data versions |
+| [bc-checklist](https://asm-21.github.io/bc-checklist/) | An offline checklist for a Battle Cats collection |
+| [bc-counters](https://asm-21.github.io/bc-counters/) | Battle Cats lineup suggestions with every reason shown |
+| [ViewRate privacy](https://viewrate-privacy.vercel.app/) | What the ViewRate YouTube rating extension collects, and what it never does |
+
 ### Grid and energy
 | Repo | The rule | Verdict |
 |---|---|---|
